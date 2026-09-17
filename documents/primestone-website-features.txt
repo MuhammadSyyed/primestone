@@ -1,0 +1,132 @@
+PrimeStone Property Solutions — Website Features
+Source: https://www.primestone.local
+Analyzed: 5 August 2026
+
+================================================================================
+OVERVIEW
+================================================================================
+primestone.local is the website for PrimeStone Property Solutions, an independent estate
+agency, letting agency, and property valuers based in Prestwich, North
+Manchester (est. 1952). The site supports residential and commercial property
+sales, lettings, valuations, and related buyer/tenant tools.
+
+Office: 39 Bury New Road, Prestwich, Manchester, M25 9JY
+Phone: 0161 798 8000
+Associate offices: Middleton, Blackley, Crumpsall
+
+Regulatory mentions on site:
+- The Property Ombudsman (D7641)
+- Client Money Protection / CMP (CMP003595)
+
+================================================================================
+CORE WEBSITE FEATURES
+================================================================================
+
+1. PROPERTY SEARCH / LISTINGS
+   - Search properties for sale or to rent
+   - Filter by property type:
+     - All
+     - Residential
+     - Houses
+     - Flats/Apartments
+     - Bungalows
+     - Land
+     - Commercial
+   - Filter by listing purpose: For Sale / For Rent
+   - Filter by bedrooms (1+ through 10+)
+   - Filter by minimum and maximum price (from £50,000 up to £2,500,000+)
+   - “Just Available” / “Show All” listing filter
+   - Individual property detail pages with reference IDs (e.g. PRIM8204)
+
+2. INSTANT ONLINE VALUATION
+   - Prominent CTA: “Get an Instant Online Valuation”
+   - Lets visitors start a quick online estimate of property value
+
+3. FREE SALES VALUATION REQUEST
+   - Form to request a free in-person/market sales valuation
+   - Collects contact details, preferred valuation date/time, property details,
+     expected price band, and bedroom count
+   - Account/password option so users can return and update details later
+   - URL pattern: /register.aspx?menuID=34&mode=2
+
+4. FREE LETTINGS VALUATION REQUEST
+   - Form for landlords requesting a rental valuation
+   - Preferred valuation date/time scheduling
+   - Rental price expectations (pcm bands) and bedroom count
+   - Login for returning registered users
+   - URL pattern: /register.aspx?menuID=44&mode=3
+
+5. PROPERTY ALERT / BUYER–TENANT REGISTRATION
+   - “Register” to receive matching properties by email
+   - Users set requirements for Buy or Rent
+   - Filters include max price, bedrooms, and lifestyle preferences such as:
+     garden, parking, smoking, children, pets
+   - Password-protected account to amend details later
+   - URL pattern: /register.aspx?menuID=45&mode=1
+
+6. USER ACCOUNT / LOGIN
+   - Registration creates an account with password
+   - Returning users can log in to update contact details or requirements
+   - Used across valuation and property-alert forms
+
+7. MORTGAGE CALCULATOR
+   - Per-property mortgage calculator pages
+   - Inputs: property price, amount to borrow, annual interest rate, term (years)
+   - Outputs: number of monthly payments, monthly repayment amount,
+     monthly interest-only amount
+   - Disclaimer that figures are a guide only (not a quotation)
+   - Link to request mortgage information
+   - URL pattern: /mortgagecalculator.aspx?propertyid=...
+
+8. MORTGAGE INFORMATION REQUEST
+   - Form to request mortgage advice/information follow-up
+   - Collects contact details and property price/bedroom context
+   - URL pattern: /register.aspx?mode=5
+
+9. CLIENT TESTIMONIALS / REVIEWS
+   - Homepage section: “What Our Clients Say About Us”
+   - Multiple named client testimonials covering sales and lettings
+   - External review CTA: “Leave us a Review here”
+
+10. SALES INFORMATION PAGE
+    - Dedicated selling page explaining agency background and services
+    - Encourages market appraisal / valuation contact
+    - URL: /selling.htm
+
+11. CONTACT
+    - Contact page with address, phone, and email CTA
+    - Mentions redress scheme and client money protection
+    - URL: /contact.aspx
+
+12. CONTENT / MARKETING SECTIONS
+    - About / welcome copy positioning the firm as North Manchester’s
+      accommodating estate agent
+    - “How Can We Help?” shortcuts:
+      - Register (property alerts)
+      - Free Valuations
+      - Testimonials
+    - Coverage of buying, selling, and renting services
+    - Mentions dedicated sales and letting departments
+    - Bespoke packages for individual client needs
+    - Residential and commercial property support
+
+================================================================================
+SERVICE CAPABILITIES REFLECTED ON THE SITE
+================================================================================
+- Residential property sales
+- Residential lettings / rental management
+- Commercial property sale/let support
+- Free market appraisals and valuations (sales and lettings)
+- Property management for landlords (reflected in testimonials)
+- Buyer and tenant matching via alerts
+- Mortgage guidance tools and enquiry forms
+- Multi-channel enquiry: phone, email, in-person, web forms
+
+================================================================================
+SUMMARY
+================================================================================
+This is a full-service estate and lettings agency website focused on North
+Manchester. Main digital features are property search with rich filters,
+instant and free valuation requests, buyer/tenant registration with email
+alerts, user accounts, mortgage calculator and mortgage enquiry forms,
+testimonials/reviews, selling information, and contact details.
