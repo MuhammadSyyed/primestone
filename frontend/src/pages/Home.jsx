@@ -28,8 +28,7 @@ export default function Home() {
           <BrandLogo variant="hero" className="hero-brand-logo" />
           <h1>{SITE.tagline}</h1>
           <p className="hero-lead">
-            Buying, selling, or renting — personal service across Prestwich and North Manchester
-            since {SITE.established}.
+            Buying, selling, or renting — personal service across Manchester.
           </p>
           <div className="hero-actions">
             <Link to="/properties" className="btn btn-accent">

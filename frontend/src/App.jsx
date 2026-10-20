@@ -1,6 +1,7 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import WhatsAppFloat from "./components/WhatsAppFloat";
 import ProtectedRoute from "./components/ProtectedRoute";
 import { AuthProvider } from "./context/AuthContext";
 import Home from "./pages/Home";
@@ -79,6 +80,7 @@ export default function App() {
             </Routes>
           </main>
           <Footer />
+          <WhatsAppFloat />
         </div>
       </BrowserRouter>
     </AuthProvider>

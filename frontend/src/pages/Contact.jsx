@@ -105,7 +105,7 @@ export default function Contact() {
               Send
             </button>
           </form>
-          <aside className="panel stack">
+          {/* <aside className="panel stack">
             <div>
               <BrandLogo variant="panel" className="contact-brand-logo" />
               <p>{SITE.address}</p>
@@ -121,6 +121,21 @@ export default function Contact() {
               <br />
               Client Money Protection: {SITE.cmp}
             </p>
+          </aside> */}
+          <aside className="panel stack">
+            <div>
+              <h2>Contact us</h2>
+              <a
+                href={`https://wa.me/${SITE.phone.replace(/\D/g, "")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="whatsapp-contact"
+                aria-label={`Contact us on WhatsApp at ${SITE.phone}`}
+              >
+                <i className="fab fa-whatsapp" aria-hidden="true" />
+                <span>{SITE.phone}</span>
+              </a>
+            </div>
           </aside>
         </div>
       </section>

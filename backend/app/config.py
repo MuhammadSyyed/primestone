@@ -3,11 +3,11 @@ from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
     SITE_NAME: str = "PrimeStone Property Solutions"
-    SITE_TAGLINE: str = "North Manchester's Most Accommodating Estate Agent"
-    SITE_ADDRESS: str = "39 Bury New Road, Prestwich, Manchester, M25 9JY"
-    SITE_PHONE: str = "0161 798 8000"
-    SITE_EMAIL: str = "enquiries@primestone.local"
-    SITE_ESTABLISHED: int = 1952
+    SITE_TAGLINE: str = "Manchester's Most Accommodating Estate Agent"
+    SITE_ADDRESS: str = ""
+    SITE_PHONE: str = "+447477656162"
+    SITE_EMAIL: str = ""
+    SITE_ESTABLISHED: int = 0
     SITE_ASSOCIATE_OFFICES: str = "Middleton, Blackley, Crumpsall"
     SITE_OMBUDSMAN: str = "The Property Ombudsman (D7641)"
     SITE_CMP: str = "CMP (CMP003595)"

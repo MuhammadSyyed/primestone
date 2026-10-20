@@ -1,12 +1,12 @@
 export const SITE = {
   name: "PrimeStone Property Solutions",
   shortName: "PrimeStone",
-  tagline: "North Manchester's Most Accommodating Estate Agent",
-  address: "39 Bury New Road, Prestwich, Manchester, M25 9JY",
-  phone: "0161 798 8000",
-  email: "enquiries@primestone.local",
-  established: 1952,
-  associateOffices: ["Middleton", "Blackley", "Crumpsall"],
+  tagline: "Manchester's Most Accommodating Estate Agent",
+  address: "",
+  phone: "+447477656162",
+  email: "",
+  established: '',
+  associateOffices: [],
   ombudsman: "The Property Ombudsman (D7641)",
   cmp: "CMP (CMP003595)",
   colors: {

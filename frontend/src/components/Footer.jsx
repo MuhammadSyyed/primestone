@@ -16,12 +16,12 @@ export default function Footer() {
               with a personal touch.
             </p>
           </div>
-          <div>
+          {/* <div>
             <strong className="footer-heading">Visit</strong>
             <p className="footer-meta">{SITE.address}</p>
             <p className="footer-meta">Also: {SITE.associateOffices.join(", ")}</p>
-          </div>
-          <div>
+          </div> */}
+          {/* <div>
             <strong className="footer-heading">Contact</strong>
             <p className="footer-meta">
               <a href={`tel:${SITE.phone.replace(/\s/g, "")}`}>{SITE.phone}</a>
@@ -32,15 +32,15 @@ export default function Footer() {
             <p className="footer-meta">
               <Link to="/contact">Send a message</Link>
             </p>
-          </div>
+          </div> */}
         </div>
         <div className="footer-bottom">
           <span>
             © {new Date().getFullYear()} {SITE.name}
           </span>
-          <span>
+          {/* <span>
             {SITE.ombudsman} · Client Money Protection: {SITE.cmp}
-          </span>
+          </span> */}
         </div>
       </div>
     </footer>

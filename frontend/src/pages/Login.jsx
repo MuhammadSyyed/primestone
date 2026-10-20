@@ -65,7 +65,7 @@ export default function Login() {
             New here? <Link to="/register">Create an account</Link>
           </p>
         </form>
-        <div className="panel" style={{ marginTop: "1rem" }}>
+        {/* <div className="panel" style={{ marginTop: "1rem" }}>
           <h3>Sample accounts</h3>
           <p className="muted" style={{ fontSize: "0.9rem" }}>
             For local demo access — click to fill credentials.
@@ -86,7 +86,7 @@ export default function Login() {
               </li>
             ))}
           </ul>
-        </div>
+        </div> */}
       </div>
     </section>
   );
