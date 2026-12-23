@@ -24,10 +24,11 @@ See `documents/UK_Real_Estate_Management_Website_Feature_Plan.pdf` for the full 
 
 ```
 estate-agency/
-  backend/          FastAPI API
-  frontend/         React app
+  backend/          FastAPI API + static UI host
+  frontend/         React app (built into frontend/dist)
   documents/        Feature plan PDF
   README.md
+  run.bat / run.sh  One command to start the whole app
 ```
 
 ## Branding / constants
@@ -36,6 +37,7 @@ estate-agency/
 | ---------------------------------- | ------------------------------------------------------ |
 | `frontend/src/constants/site.js` | Site name, palette, UK enums, sample accounts, API URL |
 | `backend/app/config.py`          | Server-side site settings (`/api/auth/site`)         |
+| `backend/app/frontend.py`        | Serves the built React UI from FastAPI               |
 
 ## Sample accounts
 
@@ -65,7 +67,7 @@ Then start the API again.
 
 ## Run everything
 
-From the project root:
+From the project root, one command builds the UI and starts a single FastAPI server that hosts both the React app and the API:
 
 ```bat
 run.bat
@@ -75,21 +77,21 @@ run.bat
 ./run.sh
 ```
 
-Opens **two terminals**:
+App: http://127.0.0.1:8000  
+API docs: http://127.0.0.1:8000/docs
 
-| Terminal | Env                                           | Command                      |
-| -------- | --------------------------------------------- | ---------------------------- |
-| Backend  | `backend/.venv` + optional `backend/.env` | `uvicorn` on `:8000`     |
-| Frontend | optional`frontend/.env`                     | `npm run dev` on `:5173` |
+The SQLite file stays at `backend/estate.db`. Copy `backend/.env.example` → `backend/.env` if you need custom settings.
 
-Copy `backend/.env.example` → `backend/.env` and `frontend/.env.example` → `frontend/.env` if you need custom settings.
+Requires **Python 3.12+** and **Node.js** (used to build the UI on startup).
 
-## Run — backend (manual)
-
-Requires **Python 3.12+**.
+## Run — manual
 
 ```bash
-cd backend
+cd frontend
+npm install
+npm run build
+
+cd ../backend
 py -3.12 -m venv .venv
 
 # Windows
@@ -98,22 +100,17 @@ py -3.12 -m venv .venv
 # source .venv/bin/activate
 
 pip install -r requirements.txt
-uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-API docs: http://127.0.0.1:8000/docs
-
-## Run — frontend (manual)
+Optional UI-only development with hot reload (API still on port 8000):
 
 ```bash
 cd frontend
-npm install
 npm run dev
 ```
 
-App: http://localhost:5173
-
-Optional: set `VITE_API_BASE` in `frontend/.env` if the API is not on `http://127.0.0.1:8000`.
+Vite proxies `/api` to the FastAPI server. Leave `VITE_API_BASE` empty so the UI talks to the same host.
 
 ## Main features
 

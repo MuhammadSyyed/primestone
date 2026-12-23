@@ -3,6 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
 from app.database import Base, SessionLocal, engine
+from app.frontend import mount_frontend
 from app.routers import (
     admin,
     alerts,
@@ -67,3 +68,6 @@ def on_startup():
 @app.get("/api/health")
 def health():
     return {"status": "ok", "site": settings.SITE_NAME}
+
+
+mount_frontend(app)
